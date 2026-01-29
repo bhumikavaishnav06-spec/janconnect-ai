@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "title": "PM Scholarship Scheme",
+    "category": "education",
+    "eligibility": "Students from economically weaker sections",
+    "documents": "Aadhaar Card, Income Certificate",
+    "keywords": ["student", "students", "education", "scholarship"],
+    "link": "https://scholarships.gov.in"
+  },
+  {
+    "id": 2,
+    "title": "National Means Cum Merit Scholarship",
+    "category": "education",
+    "eligibility": "Meritorious students from low-income families",
+    "documents": "Aadhaar Card, Income Certificate",
+    "keywords": ["student", "education", "merit"],
+    "link": "https://scholarships.gov.in"
+  },
+  {
+    "id": 3,
+    "title": "PM Ujjwala Yojana",
+    "category": "women",
+    "eligibility": "Women from BPL families",
+    "documents": "Aadhaar Card, Ration Card",
+    "keywords": ["women", "gas", "ujjwala"],
+    "link": "https://www.pmuy.gov.in"
+  },
+  {
+    "id": 4,
+    "title": "Beti Bachao Beti Padhao",
+    "category": "women",
+    "eligibility": "Girl children and women",
+    "documents": "Birth Certificate, Aadhaar",
+    "keywords": ["women", "girl", "education"],
+    "link": "https://wcd.nic.in"
+  },
+  {
+    "id": 5,
+    "title": "PM Kisan Samman Nidhi",
+    "category": "farmer",
+    "eligibility": "Small and marginal farmers",
+    "documents": "Aadhaar Card, Land Records",
+    "keywords": ["farmer", "kisan", "agriculture"],
+    "link": "https://pmkisan.gov.in"
+  },
+  {
+    "id": 6,
+    "title": "Pradhan Mantri Fasal Bima Yojana",
+    "category": "farmer",
+    "eligibility": "Farmers with crop insurance needs",
+    "documents": "Aadhaar Card, Land Records",
+    "keywords": ["farmer", "crop", "insurance"],
+    "link": "https://pmfby.gov.in"
+  },
+  {
+    "id": 7,
+    "title": "Ayushman Bharat Yojana",
+    "category": "health",
+    "eligibility": "Economically weaker families",
+    "documents": "Aadhaar Card",
+    "keywords": ["health", "medical", "ayushman"],
+    "link": "https://pmjay.gov.in"
+  },
+  {
+    "id": 8,
+    "title": "Jan Aushadhi Scheme",
+    "category": "health",
+    "eligibility": "All citizens",
+    "documents": "Prescription (if required)",
+    "keywords": ["health", "medicine"],
+    "link": "https://janaushadhi.gov.in"
+  },
+  {
+    "id": 9,
+    "title": "manrega",
+    "category": "EMPLOYMENT",
+    "eligibility": "Rural households seeking employment",
+    "documents": "Job Card, Aadhaar Card",
+    "keywords": ["job", "employment", "nrega"],
+    "link": "https://nrega.nic.in"
+  },
+  {
+    "id": 10,
+    "title": "PM Kaushal Vikas Yojana",
+    "category": "employment",
+    "eligibility": "Youth seeking skill training",
+    "documents": "Aadhaar Card",
+    "keywords": ["skill", "job", "training"],
+    "link": "https://pmkvyofficial.org"
+  },
+  {
+    "id": 11,
+    "title": "Indira Gandhi Old Age Pension Scheme",
+    "category": "senior",
+    "eligibility": "Senior citizens below poverty line",
+    "documents": "Aadhaar Card, Age Proof",
+    "keywords": ["senior", "pension", "old age"],
+    "link": "https://nsap.nic.in"
+  }
+]
